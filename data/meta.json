@@ -1,0 +1,482 @@
+{
+ "generated_at": "2026-11-29T03:17:48Z",
+ "counts_checked_at": "2026-11-29T01:40:51Z",
+ "total_records": 3460735,
+ "complaint_records": 1683514,
+ "proactive_records": 1777221,
+ "city_count": 18,
+ "mapped_sample": 130283,
+ "cell_count": 68334,
+ "grid_decimals": 3,
+ "cities": [
+  {
+   "key": "nyc",
+   "name": "New York City, NY",
+   "short": "NYC",
+   "population": 8478000,
+   "color": "#c2f53c",
+   "total_records": 517723,
+   "complaint_records": 517723,
+   "date_min": "2010-01-01",
+   "date_max": "2026-11-26",
+   "mapped_sample": 24000,
+   "datasets": [
+    {
+     "name": "NYC 311 Service Requests, 2010-2019",
+     "url": "https://data.cityofnewyork.us/d/76ig-c548",
+     "portal": "NYC Open Data",
+     "note": "DOHMH rodent complaint types: rat/mouse sightings, signs, condition attracting rodents.",
+     "count": 271884
+    },
+    {
+     "name": "NYC 311 Service Requests, 2020-present",
+     "url": "https://data.cityofnewyork.us/d/erm2-nwe9",
+     "portal": "NYC Open Data",
+     "note": "Same DOHMH rodent complaint types, current feed.",
+     "count": 245839
+    }
+   ],
+   "notes": [
+    "DOHMH rodent complaint types: rat/mouse sightings, signs, condition attracting rodents.",
+    "Same DOHMH rodent complaint types, current feed."
+   ],
+   "index": 0
+  },
+  {
+   "key": "chi",
+   "name": "Chicago, IL",
+   "short": "Chicago",
+   "population": 2721000,
+   "color": "#ff8a3d",
+   "total_records": 711971,
+   "complaint_records": 711971,
+   "date_min": "1999-11-29",
+   "date_max": "2026-11-28",
+   "mapped_sample": 23986,
+   "datasets": [
+    {
+     "name": "Chicago 311 Rodent Baiting, historical",
+     "url": "https://data.cityofchicago.org/d/97t6-zrhs",
+     "portal": "Chicago Data Portal",
+     "note": "Streets & Sanitation rodent baiting / rat complaint requests, pre-2019.",
+     "count": 319187
+    },
+    {
+     "name": "Chicago 311 Service Requests, current",
+     "url": "https://data.cityofchicago.org/d/v6vf-nfxy",
+     "portal": "Chicago Data Portal",
+     "note": "Rodent Baiting/Rat Complaint service requests, 2019-present.",
+     "count": 392784
+    }
+   ],
+   "notes": [
+    "Streets & Sanitation rodent baiting / rat complaint requests, pre-2019.",
+    "Rodent Baiting/Rat Complaint service requests, 2019-present."
+   ],
+   "index": 1
+  },
+  {
+   "key": "bal",
+   "name": "Baltimore, MD",
+   "short": "Baltimore",
+   "population": 565000,
+   "color": "#ff5d8f",
+   "total_records": 1922743,
+   "complaint_records": 145522,
+   "date_min": "2010-01-01",
+   "date_max": "2026-12-31",
+   "mapped_sample": 7000,
+   "datasets": [
+    {
+     "name": "Baltimore 311 Customer Service Requests, yearly",
+     "url": "https://data.baltimorecity.gov/datasets/baltimore::311-customer-service-requests-2022/about",
+     "portal": "Baltimore Open Data",
+     "note": "HCD-Rodents complaints plus SW-Rat Rubout service requests (proactive baiting included).",
+     "count": 1922743
+    }
+   ],
+   "notes": [
+    "HCD-Rodents complaints plus SW-Rat Rubout service requests (proactive baiting included)."
+   ],
+   "proactive_records": 1777221,
+   "index": 2
+  },
+  {
+   "key": "dc",
+   "name": "Washington, DC",
+   "short": "DC",
+   "population": 679000,
+   "color": "#b48cff",
+   "total_records": 150384,
+   "complaint_records": 150384,
+   "date_min": "2009-01-01",
+   "date_max": "2026-12-31",
+   "mapped_sample": 12000,
+   "datasets": [
+    {
+     "name": "DC 311 City Service Requests, yearly",
+     "url": "https://opendata.dc.gov/datasets/DCGIS::311-city-service-requests-in-2025/about",
+     "portal": "Open Data DC",
+     "note": "Rodent inspection/treatment and rat replacement container service requests.",
+     "count": 150384
+    }
+   ],
+   "notes": [
+    "Rodent inspection/treatment and rat replacement container service requests."
+   ],
+   "index": 3
+  },
+  {
+   "key": "bos",
+   "name": "Boston, MA",
+   "short": "Boston",
+   "population": 654000,
+   "color": "#5ad1a0",
+   "total_records": 855,
+   "complaint_records": 855,
+   "date_min": "2011-11-21",
+   "date_max": "2016-05-20",
+   "mapped_sample": 855,
+   "datasets": [
+    {
+     "name": "Boston 311 Open311 requests",
+     "url": "https://data.boston.gov/dataset/311-service-requests",
+     "portal": "Analyze Boston",
+     "note": "Inspectional Services rodent activity and rat bite cases.",
+     "count": 855
+    }
+   ],
+   "notes": [
+    "Inspectional Services rodent activity and rat bite cases."
+   ],
+   "index": 4
+  },
+  {
+   "key": "det",
+   "name": "Detroit, MI",
+   "short": "Detroit",
+   "population": 633000,
+   "color": "#ffd166",
+   "total_records": 27180,
+   "complaint_records": 27180,
+   "date_min": "2017-06-14",
+   "date_max": "2026-11-27",
+   "mapped_sample": 6000,
+   "datasets": [
+    {
+     "name": "Improve Detroit service requests",
+     "url": "https://data.detroitmi.gov/datasets/detroitmi::improve-detroit-issues/about",
+     "portal": "Detroit Open Data",
+     "note": "Rodent Extermination requests from the Improve Detroit app.",
+     "count": 27180
+    }
+   ],
+   "notes": [
+    "Rodent Extermination requests from the Improve Detroit app."
+   ],
+   "index": 5
+  },
+  {
+   "key": "cin",
+   "name": "Cincinnati, OH",
+   "short": "Cincinnati",
+   "population": 309000,
+   "color": "#7bdff2",
+   "total_records": 5279,
+   "complaint_records": 5279,
+   "date_min": "2006-07-10",
+   "date_max": "2026-11-25",
+   "mapped_sample": 0,
+   "datasets": [
+    {
+     "name": "Cincinnati 311 Non-Emergency Service Requests",
+     "url": "https://data.cincinnati-oh.gov/d/gcej-gmiw",
+     "portal": "Cincinnati Open Data",
+     "note": "Rats/rodent complaint types handled by the Health Department.",
+     "count": 5279
+    }
+   ],
+   "notes": [
+    "Rats/rodent complaint types handled by the Health Department."
+   ],
+   "index": 6
+  },
+  {
+   "key": "buf",
+   "name": "Buffalo, NY",
+   "short": "Buffalo",
+   "population": 278000,
+   "color": "#f4a261",
+   "total_records": 39144,
+   "complaint_records": 39144,
+   "date_min": "2008-07-29",
+   "date_max": "2020-07-14",
+   "mapped_sample": 12000,
+   "datasets": [
+    {
+     "name": "Buffalo Rodent Control, 2008-present",
+     "url": "https://data.buffalony.gov/d/xgmb-fjh5",
+     "portal": "Buffalo Open Data",
+     "note": "All rodent control service requests, with coordinates.",
+     "count": 39144
+    }
+   ],
+   "notes": [
+    "All rodent control service requests, with coordinates."
+   ],
+   "index": 7
+  },
+  {
+   "key": "cmb",
+   "name": "Cambridge, MA",
+   "short": "Cambridge",
+   "population": 118000,
+   "color": "#90be6d",
+   "total_records": 5233,
+   "complaint_records": 5233,
+   "date_min": "2013-10-03",
+   "date_max": "2026-11-27",
+   "mapped_sample": 5233,
+   "datasets": [
+    {
+     "name": "Cambridge Commonwealth Connect Rodent Sightings",
+     "url": "https://data.cambridgema.gov/d/uz4w-baz5",
+     "portal": "Cambridge Open Data",
+     "note": "Dedicated rodent sighting feed with coordinates.",
+     "count": 5233
+    }
+   ],
+   "notes": [
+    "Dedicated rodent sighting feed with coordinates."
+   ],
+   "index": 8
+  },
+  {
+   "key": "som",
+   "name": "Somerville, MA",
+   "short": "Somerville",
+   "population": 81000,
+   "color": "#277da1",
+   "total_records": 14811,
+   "complaint_records": 14811,
+   "date_min": "2015-07-04",
+   "date_max": "2026-11-27",
+   "mapped_sample": 0,
+   "datasets": [
+    {
+     "name": "Somerville 311 Service Requests",
+     "url": "https://data.somervillema.gov/d/4pyi-uqq6",
+     "portal": "Somerville Open Data",
+     "note": "Rats, Rodent Assistance Program and school rodent control request types.",
+     "count": 14811
+    }
+   ],
+   "notes": [
+    "Rats, Rodent Assistance Program and school rodent control request types."
+   ],
+   "index": 9
+  },
+  {
+   "key": "nola",
+   "name": "New Orleans, LA",
+   "short": "New Orleans",
+   "population": 384000,
+   "color": "#e76f51",
+   "total_records": 12668,
+   "complaint_records": 12668,
+   "date_min": "2019-01-01",
+   "date_max": "2026-11-24",
+   "mapped_sample": 12000,
+   "datasets": [
+    {
+     "name": "New Orleans 311 OPCD Calls, 2012-present",
+     "url": "https://data.nola.gov/d/2jgv-pqrq",
+     "portal": "New Orleans Open Data",
+     "note": "Mosquito, Termite & Rodent Control request type.",
+     "count": 12668
+    }
+   ],
+   "notes": [
+    "Mosquito, Termite & Rodent Control request type."
+   ],
+   "index": 10
+  },
+  {
+   "key": "nor",
+   "name": "Norfolk, VA",
+   "short": "Norfolk",
+   "population": 238000,
+   "color": "#a8dadc",
+   "total_records": 2012,
+   "complaint_records": 2012,
+   "date_min": "2019-10-02",
+   "date_max": "2026-11-24",
+   "mapped_sample": 0,
+   "datasets": [
+    {
+     "name": "Norfolk MyNorfolk 311",
+     "url": "https://data.norfolk.gov/d/nbyu-xjez",
+     "portal": "Norfolk Open Data",
+     "note": "Rat Observed and Potential Rat Harborage request types.",
+     "count": 2012
+    }
+   ],
+   "notes": [
+    "Rat Observed and Potential Rat Harborage request types."
+   ],
+   "index": 11
+  },
+  {
+   "key": "br",
+   "name": "Baton Rouge, LA",
+   "short": "Baton Rouge",
+   "population": 227000,
+   "color": "#cdb4db",
+   "total_records": 18345,
+   "complaint_records": 18345,
+   "date_min": "2019-02-07",
+   "date_max": "2026-11-25",
+   "mapped_sample": 12000,
+   "datasets": [
+    {
+     "name": "Baton Rouge Mosquito and Rodent Service Requests",
+     "url": "https://data.brla.gov/d/bktv-u9ua",
+     "portal": "Baton Rouge Open Data",
+     "note": "All RODENT service requests from the parish mosquito/rodent program.",
+     "count": 18345
+    }
+   ],
+   "notes": [
+    "All RODENT service requests from the parish mosquito/rodent program."
+   ],
+   "index": 12
+  },
+  {
+   "key": "kc",
+   "name": "Kansas City, MO",
+   "short": "Kansas City",
+   "population": 508000,
+   "color": "#ffafcc",
+   "total_records": 20177,
+   "complaint_records": 20177,
+   "date_min": "2007-01-04",
+   "date_max": "2026-11-20",
+   "mapped_sample": 3351,
+   "datasets": [
+    {
+     "name": "Kansas City 311 Call Center requests",
+     "url": "https://data.kcmo.org/d/d4px-6rwg",
+     "portal": "Kansas City Open Data",
+     "note": "Rats issue subtype (current) plus Rat Treatment/Rodent/Rat Control types (historical).",
+     "count": 20177
+    }
+   ],
+   "notes": [
+    "Rats issue subtype (current) plus Rat Treatment/Rodent/Rat Control types (historical)."
+   ],
+   "index": 13
+  },
+  {
+   "key": "dal",
+   "name": "Dallas, TX",
+   "short": "Dallas",
+   "population": 1304000,
+   "color": "#b5e48c",
+   "total_records": 665,
+   "complaint_records": 665,
+   "date_min": "2002-09-30",
+   "date_max": "2019-12-15",
+   "mapped_sample": 631,
+   "datasets": [
+    {
+     "name": "Dallas 311 Service Requests, 2000-present",
+     "url": "https://www.dallasopendata.com/d/4n3h-rfqm",
+     "portal": "Dallas Open Data",
+     "note": "Rodent Complaint / Rodents Complaint service request types.",
+     "count": 665
+    }
+   ],
+   "notes": [
+    "Rodent Complaint / Rodents Complaint service request types."
+   ],
+   "index": 14
+  },
+  {
+   "key": "pit",
+   "name": "Pittsburgh, PA",
+   "short": "Pittsburgh",
+   "population": 303000,
+   "color": "#f9c74f",
+   "total_records": 7369,
+   "complaint_records": 7369,
+   "date_min": "2015-04-30",
+   "date_max": "2025-01-28",
+   "mapped_sample": 7271,
+   "datasets": [
+    {
+     "name": "Pittsburgh 311 Data Archive",
+     "url": "https://data.wprdc.org/dataset/311-data",
+     "portal": "Western PA Regional Data Center",
+     "note": "Rodent control request type; feed stopped updating 2025-02-04.",
+     "count": 7369
+    }
+   ],
+   "notes": [
+    "Rodent control request type; feed stopped updating 2025-02-04."
+   ],
+   "index": 15
+  },
+  {
+   "key": "htf",
+   "name": "Hartford, CT",
+   "short": "Hartford",
+   "population": 121000,
+   "color": "#90e0ef",
+   "total_records": 220,
+   "complaint_records": 220,
+   "date_min": "2026-01-02",
+   "date_max": "2026-11-02",
+   "mapped_sample": 0,
+   "datasets": [
+    {
+     "name": "Hartford 311 Service Requests, current year",
+     "url": "https://data.hartford.gov/",
+     "portal": "Hartford Open Data",
+     "note": "Rodent-related record types; address geocodes only.",
+     "count": 220
+    }
+   ],
+   "notes": [
+    "Rodent-related record types; address geocodes only."
+   ],
+   "index": 16
+  },
+  {
+   "key": "sfo",
+   "name": "San Francisco, CA",
+   "short": "San Francisco",
+   "population": 808000,
+   "color": "#6fb7ff",
+   "total_records": 3956,
+   "complaint_records": 3956,
+   "date_min": "2010-01-26",
+   "date_max": "2024-06-10",
+   "mapped_sample": 3956,
+   "datasets": [
+    {
+     "name": "San Francisco 311 Cases",
+     "url": "https://data.sf.gov/d/vw6y-z8j6",
+     "portal": "DataSF",
+     "note": "Rodent/insect infestation cases; public extract currently ends 2024.",
+     "count": 3956
+    }
+   ],
+   "notes": [
+    "Rodent/insect infestation cases; public extract currently ends 2024."
+   ],
+   "index": 17
+  }
+ ],
+ "method": "Official municipal 311/open-data APIs (Socrata, ArcGIS, CKAN), queried server-side for exact counts and a recent geolocated sample; normalised to city/date/lat/lon/category/status and deduplicated by source id.",
+ "caveat": "311 volume reflects reporting and municipal service programs, not rat population. Baltimore's total includes proactive rat-baiting work orders; the complaint-oriented total excludes them. The map is a recent geolocated sample, not every historical row."
+}

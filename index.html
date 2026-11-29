@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>US Rat Complaint Atlas — 3.4M official 311 rodent records, mapped</title>
+<meta name="description" content="An open-source map of 3.46 million geolocated rat and rodent service records from 18 US municipal 311 datasets. Filter by city, year and record type; inspect coverage and official sources." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2f53c'/%3E%3Ccircle cx='25' cy='27' r='4' fill='%230b1008'/%3E%3Ccircle cx='43' cy='38' r='3' fill='%230b1008'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true"></span>
+    <div>
+      <h1>US Rat Complaint Atlas</h1>
+      <p class="sub">3.46M official rodent/rat service records from 18 city open-data APIs. No scraping. No estimates.</p>
+    </div>
+  </div>
+  <div class="stats" id="stats" aria-live="polite"></div>
+</header>
+
+<main class="layout">
+  <aside class="panel" aria-label="Filters and coverage">
+    <section>
+      <div class="section-head">
+        <h2>Filter</h2>
+        <div class="mini-actions">
+          <button id="allCities" class="linkbtn" type="button">All</button>
+          <button id="noCities" class="linkbtn" type="button">None</button>
+        </div>
+      </div>
+      <div id="cities" class="cities"></div>
+
+      <div class="yearfield">
+        <div class="yearlabels"><span>Year range</span><b id="yearLabel">—</b></div>
+        <div class="dual">
+          <input type="range" id="fromYear" min="2000" max="2026" step="1" aria-label="From year" />
+          <input type="range" id="toYear" min="2000" max="2026" step="1" aria-label="To year" />
+        </div>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" id="excludeProactive" />
+        <span>Exclude Baltimore proactive baiting <em>(1.78M work orders)</em></span>
+      </label>
+
+      <div class="layerrow" role="group" aria-label="Map layer">
+        <button id="heatBtn" class="seg active" type="button">Heat</button>
+        <button id="bubbleBtn" class="seg" type="button">Bubbles</button>
+      </div>
+
+      <div class="row">
+        <button id="reset" class="ghost" type="button">Reset</button>
+        <button id="csv" type="button">Export CSV</button>
+      </div>
+      <p class="count" id="count"></p>
+    </section>
+
+    <section>
+      <h2 id="yearTitle">Records by year</h2>
+      <div id="years" class="years" aria-label="Bar chart of mapped records by year"></div>
+      <div id="yearaxis" class="yearaxis"></div>
+      <p class="fine" id="yearNote">Bars show the geolocated sample in view. Click a bar to isolate that year.</p>
+    </section>
+
+    <section>
+      <h2>Coverage</h2>
+      <div id="coverage" class="coverage"></div>
+      <p class="fine">Counts are the full official dataset totals at build time. The map draws a recent geolocated sample per city.</p>
+    </section>
+  </aside>
+
+  <section class="mapwrap">
+    <div id="map" role="application" aria-label="Map of US rat and rodent complaints"></div>
+    <div class="legend" id="legend"></div>
+    <div class="hint">Scroll to zoom · drag to pan · click a bubble for details</div>
+    <div class="loading" id="loading">Loading 3.46M records…</div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><strong>Method.</strong> <span id="method"></span></p>
+  <p><strong>Caveat.</strong> <span id="caveat"></span></p>
+  <details class="sources" id="sourcesPanel">
+    <summary>Data sources, exact queries and limitations <span id="sourceCount"></span></summary>
+    <div id="sources"></div>
+  </details>
+  <p class="links"><a href="https://github.com/matrixneoaiagent/us-rat-atlas">Source code</a> · Built for poidh bounty #1570 · Unofficial visualisation, not affiliated with any city</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

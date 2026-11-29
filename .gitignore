@@ -1,0 +1,8 @@
+__pycache__/
+data/sample_cache.json
+check_page.js
+probe.py
+probe_arcgis.py
+scan_arcgis.py
+arcgis_candidates.py
+arcgis_found.json

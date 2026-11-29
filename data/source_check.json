@@ -1,0 +1,808 @@
+[
+ {
+  "key": "nyc",
+  "name": "New York City, NY",
+  "short": "NYC",
+  "population": 8478000,
+  "color": "#c2f53c",
+  "kind": "socrata",
+  "dataset": "NYC 311 Service Requests, 2010-2019",
+  "dataset_url": "https://data.cityofnewyork.us/d/76ig-c548",
+  "portal": "NYC Open Data",
+  "note": "DOHMH rodent complaint types: rat/mouse sightings, signs, condition attracting rodents.",
+  "endpoint": "https://data.cityofnewyork.us/resource/76ig-c548.json",
+  "where": "complaint_type like '%Rodent%'",
+  "date_field": "created_date",
+  "id_field": "unique_key",
+  "type_field": "descriptor",
+  "status_field": "status",
+  "place_field": "borough",
+  "lat_field": "latitude",
+  "lon_field": "longitude",
+  "year_fixed": null,
+  "parts_out": [
+   {
+    "count": 271884
+   }
+  ],
+  "total_records": 271884,
+  "date_min": "2010-01-01",
+  "date_max": "2019-12-31",
+  "ok": true
+ },
+ {
+  "key": "nyc2",
+  "name": "New York City, NY",
+  "short": "NYC",
+  "population": 8478000,
+  "color": "#c2f53c",
+  "kind": "socrata",
+  "dataset": "NYC 311 Service Requests, 2020-present",
+  "dataset_url": "https://data.cityofnewyork.us/d/erm2-nwe9",
+  "portal": "NYC Open Data",
+  "note": "Same DOHMH rodent complaint types, current feed.",
+  "endpoint": "https://data.cityofnewyork.us/resource/erm2-nwe9.json",
+  "where": "complaint_type like '%Rodent%'",
+  "date_field": "created_date",
+  "id_field": "unique_key",
+  "type_field": "descriptor",
+  "status_field": "status",
+  "place_field": "borough",
+  "lat_field": "latitude",
+  "lon_field": "longitude",
+  "year_fixed": null,
+  "parts_out": [
+   {
+    "count": 245839
+   }
+  ],
+  "total_records": 245839,
+  "date_min": "2020-01-01",
+  "date_max": "2026-11-26",
+  "ok": true
+ },
+ {
+  "key": "chi",
+  "name": "Chicago, IL",
+  "short": "Chicago",
+  "population": 2721000,
+  "color": "#ff8a3d",
+  "kind": "socrata",
+  "dataset": "Chicago 311 Rodent Baiting, historical",
+  "dataset_url": "https://data.cityofchicago.org/d/97t6-zrhs",
+  "portal": "Chicago Data Portal",
+  "note": "Streets & Sanitation rodent baiting / rat complaint requests, pre-2019.",
+  "endpoint": "https://data.cityofchicago.org/resource/97t6-zrhs.json",
+  "where": "1=1",
+  "date_field": "creation_date",
+  "id_field": "service_request_number",
+  "type_field": "type_of_service_request",
+  "status_field": "status",
+  "place_field": "ward",
+  "lat_field": "latitude",
+  "lon_field": "longitude",
+  "year_fixed": null,
+  "parts_out": [
+   {
+    "count": 319187
+   }
+  ],
+  "total_records": 319187,
+  "date_min": "1999-11-29",
+  "date_max": "2018-12-18",
+  "ok": true
+ },
+ {
+  "key": "chi2",
+  "name": "Chicago, IL",
+  "short": "Chicago",
+  "population": 2721000,
+  "color": "#ff8a3d",
+  "kind": "socrata",
+  "dataset": "Chicago 311 Service Requests, current",
+  "dataset_url": "https://data.cityofchicago.org/d/v6vf-nfxy",
+  "portal": "Chicago Data Portal",
+  "note": "Rodent Baiting/Rat Complaint service requests, 2019-present.",
+  "endpoint": "https://data.cityofchicago.org/resource/v6vf-nfxy.json",
+  "where": "sr_type='Rodent Baiting/Rat Complaint'",
+  "date_field": "created_date",
+  "id_field": "sr_number",
+  "type_field": "sr_type",
+  "status_field": "status",
+  "place_field": "ward",
+  "lat_field": "latitude",
+  "lon_field": "longitude",
+  "year_fixed": null,
+  "parts_out": [
+   {
+    "count": 392784
+   }
+  ],
+  "total_records": 392784,
+  "date_min": "2019-02-25",
+  "date_max": "2026-11-28",
+  "ok": true
+ },
+ {
+  "key": "bal",
+  "name": "Baltimore, MD",
+  "short": "Baltimore",
+  "population": 565000,
+  "color": "#ff5d8f",
+  "kind": "arcgis_multi",
+  "dataset": "Baltimore 311 Customer Service Requests, yearly",
+  "dataset_url": "https://data.baltimorecity.gov/datasets/baltimore::311-customer-service-requests-2022/about",
+  "portal": "Baltimore Open Data",
+  "note": "HCD-Rodents complaints plus SW-Rat Rubout service requests (proactive baiting included).",
+  "where": "SRType='HCD-Rodents' OR SRType LIKE 'SW-Rat%'",
+  "date_field": "LastActivity",
+  "id_field": "ServiceRequestNum",
+  "type_field": "SRType",
+  "status_field": "SRStatus",
+  "place_field": "Neighborhood",
+  "lat_field": "Latitude",
+  "lon_field": "Longitude",
+  "year_from_layer": true,
+  "parts_out": [
+   {
+    "year": 2022,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/0",
+    "count": 142031
+   },
+   {
+    "year": 2021,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/1",
+    "count": 163634
+   },
+   {
+    "year": 2020,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/2",
+    "count": 124253
+   },
+   {
+    "year": 2019,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/3",
+    "count": 149763
+   },
+   {
+    "year": 2018,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/4",
+    "count": 174045
+   },
+   {
+    "year": 2017,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/5",
+    "count": 134392
+   },
+   {
+    "year": 2016,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/6",
+    "count": 119514
+   },
+   {
+    "year": 2015,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/7",
+    "count": 118209
+   },
+   {
+    "year": 2014,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/8",
+    "count": 76583
+   },
+   {
+    "year": 2013,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/9",
+    "count": 43618
+   },
+   {
+    "year": 2012,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/10",
+    "count": 32307
+   },
+   {
+    "year": 2011,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/11",
+    "count": 41708
+   },
+   {
+    "year": 2010,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_Yearly/FeatureServer/12",
+    "count": 21312
+   },
+   {
+    "year": 2023,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_2023/FeatureServer/0",
+    "count": 140980
+   },
+   {
+    "year": 2024,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_2024/FeatureServer/0",
+    "count": 155306
+   },
+   {
+    "year": 2025,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_2025/FeatureServer/0",
+    "count": 123755
+   },
+   {
+    "year": 2026,
+    "layer": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/311_Customer_Service_Requests_current/FeatureServer/0",
+    "count": 161333
+   }
+  ],
+  "total_records": 1922743,
+  "date_min": "2010-01-01",
+  "date_max": "2026-12-31",
+  "ok": true
+ },
+ {
+  "key": "dc",
+  "name": "Washington, DC",
+  "short": "DC",
+  "population": 679000,
+  "color": "#b48cff",
+  "kind": "arcgis_multi",
+  "dataset": "DC 311 City Service Requests, yearly",
+  "dataset_url": "https://opendata.dc.gov/datasets/DCGIS::311-city-service-requests-in-2025/about",
+  "portal": "Open Data DC",
+  "note": "Rodent inspection/treatment and rat replacement container service requests.",
+  "where": "SERVICECODEDESCRIPTION LIKE '%Rodent%' OR SERVICECODEDESCRIPTION LIKE 'Rat %'",
+  "date_field": "ADDDATE",
+  "id_field": "SERVICEREQUESTID",
+  "type_field": "SERVICECODEDESCRIPTION",
+  "status_field": "SERVICEORDERSTATUS",
+  "place_field": "WARD",
+  "lat_field": "LATITUDE",
+  "lon_field": "LONGITUDE",
+  "year_from_layer": true,
+  "parts_out": [
+   {
+    "year": 2009,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/0",
+    "count": 421
+   },
+   {
+    "year": 2010,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/1",
+    "count": 1448
+   },
+   {
+    "year": 2011,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/2",
+    "count": 833
+   },
+   {
+    "year": 2012,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/3",
+    "count": 2704
+   },
+   {
+    "year": 2013,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/4",
+    "count": 2596
+   },
+   {
+    "year": 2014,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/5",
+    "count": 2356
+   },
+   {
+    "year": 2015,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/6",
+    "count": 2303
+   },
+   {
+    "year": 2016,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/7",
+    "count": 3534
+   },
+   {
+    "year": 2017,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/8",
+    "count": 5311
+   },
+   {
+    "year": 2018,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/9",
+    "count": 6051
+   },
+   {
+    "year": 2019,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/10",
+    "count": 7072
+   },
+   {
+    "year": 2020,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/11",
+    "count": 9326
+   },
+   {
+    "year": 2021,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/12",
+    "count": 12971
+   },
+   {
+    "year": 2022,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/14",
+    "count": 14755
+   },
+   {
+    "year": 2023,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/15",
+    "count": 19224
+   },
+   {
+    "year": 2024,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/16",
+    "count": 18495
+   },
+   {
+    "year": 2025,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/18",
+    "count": 18541
+   },
+   {
+    "year": 2026,
+    "layer": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/21",
+    "count": 22443
+   }
+  ],
+  "total_records": 150384,
+  "date_min": "2009-01-01",
+  "date_max": "2026-12-31",
+  "ok": true
+ },
+ {
+  "key": "bos",
+  "name": "Boston, MA",
+  "short": "Boston",
+  "population": 654000,
+  "color": "#5ad1a0",
+  "kind": "arcgis",
+  "dataset": "Boston 311 Open311 requests",
+  "dataset_url": "https://data.boston.gov/dataset/311-service-requests",
+  "portal": "Analyze Boston",
+  "note": "Inspectional Services rodent activity and rat bite cases.",
+  "layer": "https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/Open_311/FeatureServer/0",
+  "where": "TYPE IN ('Rodent Activity','Rat Bite')",
+  "date_field": "OPEN_DT",
+  "id_field": "CASE_ENQUI",
+  "type_field": "TYPE",
+  "status_field": "CASE_STATU",
+  "place_field": "neighborho",
+  "lat_field": "LATITUDE",
+  "lon_field": "LONGITUDE",
+  "parts_out": [
+   {
+    "layer": "https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/Open_311/FeatureServer/0",
+    "count": 855
+   }
+  ],
+  "total_records": 855,
+  "date_min": "01/02/2016",
+  "date_max": "12/30/2015",
+  "ok": true
+ },
+ {
+  "key": "det",
+  "name": "Detroit, MI",
+  "short": "Detroit",
+  "population": 633000,
+  "color": "#ffd166",
+  "kind": "arcgis",
+  "dataset": "Improve Detroit service requests",
+  "dataset_url": "https://data.detroitmi.gov/datasets/detroitmi::improve-detroit-issues/about",
+  "portal": "Detroit Open Data",
+  "note": "Rodent Extermination requests from the Improve Detroit app.",
+  "layer": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/improve_detroit/FeatureServer/0",
+  "where": "\"request_type\" = 'Rodent Extermination'",
+  "date_field": "created_at",
+  "id_field": "issue_id",
+  "type_field": "request_type",
+  "status_field": "status",
+  "place_field": "neighborhood",
+  "lat_field": "latitude",
+  "lon_field": "longitude",
+  "parts_out": [
+   {
+    "layer": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/improve_detroit/FeatureServer/0",
+    "count": 27180
+   }
+  ],
+  "total_records": 27180,
+  "date_min": "1497467851",
+  "date_max": "",
+  "ok": true
+ },
+ {
+  "key": "cin",
+  "name": "Cincinnati, OH",
+  "short": "Cincinnati",
+  "population": 309000,
+  "color": "#7bdff2",
+  "kind": "socrata",
+  "dataset": "Cincinnati 311 Non-Emergency Service Requests",
+  "dataset_url": "https://data.cincinnati-oh.gov/d/gcej-gmiw",
+  "portal": "Cincinnati Open Data",
+  "note": "Rats/rodent complaint types handled by the Health Department.",
+  "endpoint": "https://data.cincinnati-oh.gov/resource/gcej-gmiw.json",
+  "where": "sr_type_desc LIKE 'RATS%' OR sr_type_desc LIKE '%RODENTS%' OR sr_type_desc LIKE 'INSTITUTION, RATS%'",
+  "date_field": "date_created",
+  "id_field": "sr_number",
+  "type_field": "sr_type_desc",
+  "status_field": "sr_status",
+  "place_field": "neighborhood",
+  "lat_field": null,
+  "lon_field": null,
+  "parts_out": [
+   {
+    "count": 5279
+   }
+  ],
+  "total_records": 5279,
+  "date_min": "2006-07-10",
+  "date_max": "2026-11-25",
+  "ok": true
+ },
+ {
+  "key": "buf",
+  "name": "Buffalo, NY",
+  "short": "Buffalo",
+  "population": 278000,
+  "color": "#f4a261",
+  "kind": "socrata",
+  "dataset": "Buffalo Rodent Control, 2008-present",
+  "dataset_url": "https://data.buffalony.gov/d/xgmb-fjh5",
+  "portal": "Buffalo Open Data",
+  "note": "All rodent control service requests, with coordinates.",
+  "endpoint": "https://data.buffalony.gov/resource/xgmb-fjh5.json",
+  "where": "1=1",
+  "date_field": "open_date",
+  "id_field": "case_reference",
+  "type_field": "type",
+  "status_field": "status",
+  "place_field": "council_district",
+  "lat_field": "latitude",
+  "lon_field": "longitude",
+  "parts_out": [
+   {
+    "count": 39144
+   }
+  ],
+  "total_records": 39144,
+  "date_min": "2008-07-29",
+  "date_max": "2020-07-14",
+  "ok": true
+ },
+ {
+  "key": "cmb",
+  "name": "Cambridge, MA",
+  "short": "Cambridge",
+  "population": 118000,
+  "color": "#90be6d",
+  "kind": "socrata",
+  "dataset": "Cambridge Commonwealth Connect Rodent Sightings",
+  "dataset_url": "https://data.cambridgema.gov/d/uz4w-baz5",
+  "portal": "Cambridge Open Data",
+  "note": "Dedicated rodent sighting feed with coordinates.",
+  "endpoint": "https://data.cambridgema.gov/resource/uz4w-baz5.json",
+  "where": "1=1",
+  "date_field": "ticket_created_date_time",
+  "id_field": "ticket_id",
+  "type_field": "issue_type",
+  "status_field": "ticket_status",
+  "place_field": "address",
+  "lat_field": "lat",
+  "lon_field": "lng",
+  "parts_out": [
+   {
+    "count": 5233
+   }
+  ],
+  "total_records": 5233,
+  "date_min": "2013-10-03",
+  "date_max": "2026-11-27",
+  "ok": true
+ },
+ {
+  "key": "som",
+  "name": "Somerville, MA",
+  "short": "Somerville",
+  "population": 81000,
+  "color": "#277da1",
+  "kind": "socrata",
+  "dataset": "Somerville 311 Service Requests",
+  "dataset_url": "https://data.somervillema.gov/d/4pyi-uqq6",
+  "portal": "Somerville Open Data",
+  "note": "Rats, Rodent Assistance Program and school rodent control request types.",
+  "endpoint": "https://data.somervillema.gov/resource/4pyi-uqq6.json",
+  "where": "type LIKE 'Rats%' OR type LIKE 'Rodent%' OR type LIKE 'School Rodent%'",
+  "date_field": "date_created",
+  "id_field": "id",
+  "type_field": "type",
+  "status_field": "most_recent_status",
+  "place_field": "ward",
+  "lat_field": null,
+  "lon_field": null,
+  "parts_out": [
+   {
+    "count": 14811
+   }
+  ],
+  "total_records": 14811,
+  "date_min": "2015-07-04",
+  "date_max": "2026-11-27",
+  "ok": true
+ },
+ {
+  "key": "nola",
+  "name": "New Orleans, LA",
+  "short": "New Orleans",
+  "population": 384000,
+  "color": "#e76f51",
+  "kind": "socrata",
+  "dataset": "New Orleans 311 OPCD Calls, 2012-present",
+  "dataset_url": "https://data.nola.gov/d/2jgv-pqrq",
+  "portal": "New Orleans Open Data",
+  "note": "Mosquito, Termite & Rodent Control request type.",
+  "endpoint": "https://data.nola.gov/resource/2jgv-pqrq.json",
+  "where": "request_type LIKE '%Rodent%'",
+  "date_field": "date_created",
+  "id_field": "service_request",
+  "type_field": "request_type",
+  "status_field": "request_status",
+  "place_field": "address_councildis",
+  "lat_field": "latitude",
+  "lon_field": "longitude",
+  "parts_out": [
+   {
+    "count": 12668
+   }
+  ],
+  "total_records": 12668,
+  "date_min": "2019-01-01",
+  "date_max": "2026-11-24",
+  "ok": true
+ },
+ {
+  "key": "nor",
+  "name": "Norfolk, VA",
+  "short": "Norfolk",
+  "population": 238000,
+  "color": "#a8dadc",
+  "kind": "socrata",
+  "dataset": "Norfolk MyNorfolk 311",
+  "dataset_url": "https://data.norfolk.gov/d/nbyu-xjez",
+  "portal": "Norfolk Open Data",
+  "note": "Rat Observed and Potential Rat Harborage request types.",
+  "endpoint": "https://data.norfolk.gov/resource/nbyu-xjez.json",
+  "where": "service_request_type IN ('Rat Observed','Potential Rat Harborage')",
+  "date_field": "creation_date",
+  "id_field": "service_request_number",
+  "type_field": "service_request_type",
+  "status_field": "status",
+  "place_field": "location",
+  "lat_field": null,
+  "lon_field": null,
+  "parts_out": [
+   {
+    "count": 2012
+   }
+  ],
+  "total_records": 2012,
+  "date_min": "2019-10-02",
+  "date_max": "2026-11-24",
+  "ok": true
+ },
+ {
+  "key": "aus",
+  "name": "Austin, TX",
+  "short": "Austin",
+  "population": 974000,
+  "color": "#f28482",
+  "kind": "socrata",
+  "dataset": "Austin 311 Public Data",
+  "dataset_url": "https://datahub.austintexas.gov/d/xwdj-i9he",
+  "portal": "Austin Open Data",
+  "note": "Rodent-related 311 service request types.",
+  "endpoint": "https://datahub.austintexas.gov/resource/xwdj-i9he.json",
+  "where": "lower(sr_type_desc) like '%rodent%'",
+  "date_field": "sr_created_date",
+  "id_field": "sr_number",
+  "type_field": "sr_type_desc",
+  "status_field": "sr_status_desc",
+  "place_field": "sr_location_council_district",
+  "lat_field": "sr_location_lat",
+  "lon_field": "sr_location_long",
+  "parts_out": [
+   {
+    "count": 0
+   }
+  ],
+  "total_records": 0,
+  "date_min": "",
+  "date_max": "",
+  "ok": true
+ },
+ {
+  "key": "br",
+  "name": "Baton Rouge, LA",
+  "short": "Baton Rouge",
+  "population": 227000,
+  "color": "#cdb4db",
+  "kind": "socrata",
+  "dataset": "Baton Rouge Mosquito and Rodent Service Requests",
+  "dataset_url": "https://data.brla.gov/d/bktv-u9ua",
+  "portal": "Baton Rouge Open Data",
+  "note": "All RODENT service requests from the parish mosquito/rodent program.",
+  "endpoint": "https://data.brla.gov/resource/bktv-u9ua.json",
+  "where": "type='RODENT'",
+  "date_field": "call_in_date",
+  "id_field": "recordno",
+  "type_field": "type",
+  "status_field": null,
+  "place_field": "zip_code",
+  "lat_field": null,
+  "lon_field": null,
+  "point_field": "geolocation",
+  "parts_out": [
+   {
+    "count": 18345
+   }
+  ],
+  "total_records": 18345,
+  "date_min": "2019-02-07",
+  "date_max": "2026-11-25",
+  "ok": true
+ },
+ {
+  "key": "kc",
+  "name": "Kansas City, MO",
+  "short": "Kansas City",
+  "population": 508000,
+  "color": "#ffafcc",
+  "kind": "socrata_multi",
+  "dataset": "Kansas City 311 Call Center requests",
+  "dataset_url": "https://data.kcmo.org/d/d4px-6rwg",
+  "portal": "Kansas City Open Data",
+  "note": "Rats issue subtype (current) plus Rat Treatment/Rodent/Rat Control types (historical).",
+  "parts_out": [
+   {
+    "endpoint": "https://data.kcmo.org/resource/d4px-6rwg.json",
+    "where": "issue_sub_type='Rats'",
+    "count": 3395
+   },
+   {
+    "endpoint": "https://data.kcmo.org/resource/7at3-sxhp.json",
+    "where": "type IN ('Rat Treatment','Rodent','Rat Control and Treatment')",
+    "count": 16782
+   }
+  ],
+  "total_records": 20177,
+  "date_min": "2007-01-04",
+  "date_max": "2026-11-20",
+  "ok": true
+ },
+ {
+  "key": "dal",
+  "name": "Dallas, TX",
+  "short": "Dallas",
+  "population": 1304000,
+  "color": "#b5e48c",
+  "kind": "socrata",
+  "dataset": "Dallas 311 Service Requests, 2000-present",
+  "dataset_url": "https://www.dallasopendata.com/d/4n3h-rfqm",
+  "portal": "Dallas Open Data",
+  "note": "Rodent Complaint / Rodents Complaint service request types.",
+  "endpoint": "https://www.dallasopendata.com/resource/4n3h-rfqm.json",
+  "where": "service_request_type LIKE '%Rodent%'",
+  "date_field": "created_date",
+  "id_field": "service_request_number",
+  "type_field": "service_request_type",
+  "status_field": "status",
+  "place_field": "city_council_district",
+  "lat_field": null,
+  "lon_field": null,
+  "latlon_text_field": "lat_long_location",
+  "parts_out": [
+   {
+    "count": 665
+   }
+  ],
+  "total_records": 665,
+  "date_min": "2002-09-30",
+  "date_max": "2019-12-15",
+  "ok": true
+ },
+ {
+  "key": "pit",
+  "name": "Pittsburgh, PA",
+  "short": "Pittsburgh",
+  "population": 303000,
+  "color": "#f9c74f",
+  "kind": "ckan",
+  "dataset": "Pittsburgh 311 Data Archive",
+  "dataset_url": "https://data.wprdc.org/dataset/311-data",
+  "portal": "Western PA Regional Data Center",
+  "note": "Rodent control request type; feed stopped updating 2025-02-04.",
+  "resource_id": "29462525-62a6-45bf-9b5e-ad2e1c06348d",
+  "where": "\"request_type_name\" = 'Rodent control'",
+  "date_field": "create_date_et",
+  "id_field": "_id",
+  "type_field": "request_type_name",
+  "status_field": "status_name",
+  "place_field": "neighborhood",
+  "lat_field": "latitude",
+  "lon_field": "longitude",
+  "parts_out": [
+   {
+    "count": 7369
+   }
+  ],
+  "total_records": 7369,
+  "date_min": "2015-04-30",
+  "date_max": "2025-01-28",
+  "ok": true
+ },
+ {
+  "key": "htf",
+  "name": "Hartford, CT",
+  "short": "Hartford",
+  "population": 121000,
+  "color": "#90e0ef",
+  "kind": "arcgis",
+  "dataset": "Hartford 311 Service Requests, current year",
+  "dataset_url": "https://data.hartford.gov/",
+  "portal": "Hartford Open Data",
+  "note": "Rodent-related record types; address geocodes only.",
+  "layer": "https://utility.arcgis.com/usrsvcs/servers/2185af186dda46caa1e59323407d1daf/rest/services/Service_Requests_2015_to_Current/FeatureServer/9",
+  "where": "UPPER(USER_Record_Type) LIKE '%RODENT%' OR UPPER(USER_Record_Type) LIKE '%RAT%'",
+  "date_field": "USER_Opened_Date",
+  "id_field": "USER_Record_Number",
+  "type_field": "USER_Record_Type",
+  "status_field": "USER_Record_Status",
+  "place_field": "IN_Neighborhood",
+  "lat_field": null,
+  "lon_field": null,
+  "parts_out": [
+   {
+    "layer": "https://utility.arcgis.com/usrsvcs/servers/2185af186dda46caa1e59323407d1daf/rest/services/Service_Requests_2015_to_Current/FeatureServer/9",
+    "count": 220
+   }
+  ],
+  "total_records": 220,
+  "date_min": "2026-01-02",
+  "date_max": "2026-11-02",
+  "ok": true
+ },
+ {
+  "key": "sfo",
+  "name": "San Francisco, CA",
+  "short": "San Francisco",
+  "population": 808000,
+  "color": "#6fb7ff",
+  "kind": "socrata",
+  "dataset": "San Francisco 311 Cases",
+  "dataset_url": "https://data.sf.gov/d/vw6y-z8j6",
+  "portal": "DataSF",
+  "note": "Rodent/insect infestation cases; public extract currently ends 2024.",
+  "endpoint": "https://data.sf.gov/resource/vw6y-z8j6.json",
+  "where": "service_details like '%Rodent%' AND lat IS NOT NULL",
+  "date_field": "requested_datetime",
+  "id_field": "service_request_id",
+  "type_field": "service_details",
+  "status_field": "status_description",
+  "place_field": "analysis_neighborhood",
+  "lat_field": "lat",
+  "lon_field": "long",
+  "parts_out": [
+   {
+    "count": 3956
+   }
+  ],
+  "total_records": 3956,
+  "date_min": "2010-01-26",
+  "date_max": "2024-06-10",
+  "ok": true
+ }
+]
