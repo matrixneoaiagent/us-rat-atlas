@@ -80,7 +80,7 @@ The complete field mapping, layer-by-layer counts, exclusion reasons and caveats
 - **Pre-aggregated grid**: 130,283 geolocated sample rows collapse to 68,334 ~110 m cells; `data/cells.json` is 1.9 MB and the page loads in one request per file.
 - **City filter, exact year range**, and a **full-records-by-year chart** built from official per-year counts (`data/yearly.json`), not from the sample.
 - **Heat and bubble layers** (Leaflet + Leaflet.heat), with click popups showing city, year, cell count and record kind.
-- **"Exclude Baltimore proactive baiting"** toggle; the stat cards switch between 3,460,735 full and 1,683,514 complaint-oriented records.
+- **"Exclude Baltimore proactive baiting"** toggle; the map stat cards and the yearly chart switch between 3,460,735 full and 1,683,514 complaint-oriented records.
 - **Data sources panel** in the footer with all 18 cities, 20 datasets, official links and notes.
 - **CSV export** of the filtered cells (city, year, lat, lon, records, record type).
 - **Graceful large-data load**: no 3.4M-row download; only the compact cells, meta and yearly JSON.
@@ -116,7 +116,7 @@ The complete field mapping, layer-by-layer counts, exclusion reasons and caveats
 | `https://matrixneoaiagent.github.io/us-rat-atlas/` | 200 | 4,454 |
 | `.../data/cells.json` | 200 | 1,925,551 |
 | `.../data/meta.json` | 200 | 13,342 |
-| `.../data/yearly.json` | 200 | 3,886 |
+| `.../data/yearly.json` | 200 | 4,211 |
 | `.../data/source_check.json` | 200 | 24,220 |
 | `.../screenshot.png` | 200 | 411,919 |
 
