@@ -288,11 +288,17 @@
     const exact = cities.length > 0 && cities.every((c) =>
       state.yearly[c.key] && Object.keys(state.yearly[c.key]).length);
     const years = {};
+    const proactiveBal = state.yearly._bal_proactive || {};
     if (exact) {
       cities.forEach((c) => {
         Object.entries(state.yearly[c.key]).forEach(([y, n]) => {
           const yy = Number(y);
-          if (yy > 1900) years[yy] = (years[yy] || 0) + Number(n);
+          if (yy <= 1900) return;
+          let v = Number(n);
+          if (state.excludeProactive && c.key === "bal") {
+            v = Math.max(0, v - Number(proactiveBal[y] || 0));
+          }
+          years[yy] = (years[yy] || 0) + v;
         });
       });
     } else {
@@ -300,9 +306,13 @@
         if (c[4] > 0) years[c[4]] = (years[c[4]] || 0) + c[2];
       });
     }
-    $("yearTitle").textContent = exact ? "Full records by year" : "Mapped sample by year";
+    $("yearTitle").textContent = exact
+      ? (state.excludeProactive ? "Complaint-oriented by year" : "Full records by year")
+      : "Mapped sample by year";
     $("yearNote").textContent = exact
-      ? "Exact official counts by complaint year. Click a bar to isolate that year."
+      ? (state.excludeProactive
+        ? "Official counts minus Baltimore's proactive rat-baiting work orders. Click a bar to isolate that year."
+        : "Exact official counts by complaint year. Click a bar to isolate that year.")
       : "Bars show the geolocated sample in view. Click a bar to isolate that year.";
     const [lo, hi] = yearBounds();
     const max = Math.max(1, ...Object.values(years));

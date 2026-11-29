@@ -102,6 +102,13 @@ def main():
                 "buf", "cmb", "som", "nola", "nor", "br", "kc", "dal", "pit",
                 "htf", "sfo"]
     alias = {"nyc2": "nyc", "chi2": "chi"}
+    # Baltimore's explicitly proactive SW-Rat Rubout Proactive work orders by year.
+    proactive_bal = {
+        2010: 11324, 2011: 32242, 2012: 21538, 2013: 32940, 2014: 66613,
+        2015: 106720, 2016: 109224, 2017: 126358, 2018: 167360,
+        2019: 143345, 2020: 117726, 2021: 153815, 2022: 134079,
+        2023: 133589, 2024: 148549, 2025: 117735, 2026: 154064,
+    }
     out = {}
     with cf.ThreadPoolExecutor(max_workers=3) as ex:
         futs = {ex.submit(years_for, by_key[k], checks): k for k in included}
@@ -113,6 +120,7 @@ def main():
             for year, n in y.items():
                 dst[year] = dst.get(year, 0) + n
             print(f"[{key}] {len(y)} years {sum(y.values())}")
+    out["_bal_proactive"] = {str(k): v for k, v in proactive_bal.items()}
     json.dump(out, open(os.path.join(DATA, "yearly.json"), "w"), indent=1)
     print("wrote data/yearly.json")
 
